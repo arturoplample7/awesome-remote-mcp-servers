@@ -6545,6 +6545,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [JustFill](https://justfill.app/mcp) `https://justfill.app/api/mcp`
   [![JustFill MCP connector](https://glama.ai/mcp/connectors/io.github.mrmaciej1/justfill-pdf-forms/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.mrmaciej1/justfill-pdf-forms)
   🔐 - Detect, review, and fill existing PDF forms (including flat or scanned PDFs) from JSON or saved templates.
+- [Kaitako](https://kaitako.app/mcp/) `https://europe-west1-jarvis-apl.cloudfunctions.net/mcp`
+  [![Kaitako MCP connector](https://glama.ai/mcp/connectors/app.kaitako/kaitako/badges/score.svg)](https://glama.ai/mcp/connectors/app.kaitako/kaitako)
+  🔐 - AI life assistant for tasks, habits, expenses and home — your own data, with OAuth permissions.
 - [KDAN PDF](https://pdf-reader.kdandoc.com/products/mcp/claude) `https://mcp.kdandoc.com/mcp`
   [![KDAN PDF MCP connector](https://glama.ai/mcp/connectors/com.kdandoc.mcp/kdan-pdf-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.kdandoc.mcp/kdan-pdf-mcp)
   🔓 - Compress, delete pages, redact PII, compare versions, and add or remove password protection on PDFs.
